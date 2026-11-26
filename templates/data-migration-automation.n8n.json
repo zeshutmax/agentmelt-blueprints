@@ -454,7 +454,7 @@
       "id": "data-migration-automation-06",
       "name": "HubSpot (sandbox): Dry run",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         2560,
         300

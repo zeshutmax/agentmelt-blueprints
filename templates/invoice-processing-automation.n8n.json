@@ -520,7 +520,7 @@
       "id": "invoice-processing-automation-07",
       "name": "Xero: Post to the ERP",
       "type": "n8n-nodes-base.xero",
-      "typeVersion": 1,
+      "typeVersion": 1.1,
       "position": [
         2880,
         300

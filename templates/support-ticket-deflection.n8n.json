@@ -267,7 +267,7 @@
       "id": "support-ticket-deflection-02",
       "name": "HubSpot: Fetch customer context",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         640,
         300

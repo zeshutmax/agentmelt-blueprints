@@ -526,7 +526,7 @@
       "id": "customer-win-back-automation-07",
       "name": "HubSpot: Track reactivation",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         3200,
         300

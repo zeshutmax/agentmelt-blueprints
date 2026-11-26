@@ -539,7 +539,7 @@
       "id": "cold-outbound-sequencing-05",
       "name": "Lemlist: Load into the sequencer",
       "type": "n8n-nodes-base.lemlist",
-      "typeVersion": 2,
+      "typeVersion": 2.1,
       "position": [
         2560,
         300

@@ -405,7 +405,7 @@
       "id": "review-response-automation-03",
       "name": "HubSpot: Fetch context",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         1600,
         300

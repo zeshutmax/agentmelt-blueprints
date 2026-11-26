@@ -659,7 +659,7 @@
       "id": "listing-description-automation-07",
       "name": "Facebook Graph API: Publish",
       "type": "n8n-nodes-base.facebookGraphApi",
-      "typeVersion": 1,
+      "typeVersion": 1.1,
       "position": [
         3520,
         300

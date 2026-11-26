@@ -372,7 +372,7 @@
       "id": "employee-onboarding-automation-06",
       "name": "Google Calendar: Schedule the first two weeks",
       "type": "n8n-nodes-base.googleCalendar",
-      "typeVersion": 1.3,
+      "typeVersion": 1.4,
       "position": [
         1920,
         300

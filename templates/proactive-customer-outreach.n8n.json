@@ -267,7 +267,7 @@
       "id": "proactive-customer-outreach-02",
       "name": "HubSpot: Load the customer's context",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         640,
         300
@@ -450,7 +450,7 @@
       "id": "proactive-customer-outreach-07",
       "name": "HubSpot: Log and watch the response",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         2560,
         300

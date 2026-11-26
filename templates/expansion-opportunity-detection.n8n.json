@@ -293,7 +293,7 @@
       "id": "expansion-opportunity-detection-02",
       "name": "HubSpot: Pull engagement and buying signals",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         960,
         300
@@ -462,7 +462,7 @@
       "id": "expansion-opportunity-detection-06",
       "name": "HubSpot: Route to the owner",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         2560,
         300

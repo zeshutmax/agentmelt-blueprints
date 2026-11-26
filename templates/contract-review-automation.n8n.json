@@ -504,7 +504,7 @@
       "id": "contract-review-automation-07",
       "name": "HubSpot: Log and learn",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         2880,
         300

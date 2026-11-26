@@ -268,7 +268,7 @@
       "id": "interview-scheduling-automation-02",
       "name": "Google Calendar: Find common slots",
       "type": "n8n-nodes-base.googleCalendar",
-      "typeVersion": 1.3,
+      "typeVersion": 1.4,
       "position": [
         640,
         300
@@ -311,7 +311,7 @@
       "id": "interview-scheduling-automation-04",
       "name": "Google Calendar: Book",
       "type": "n8n-nodes-base.googleCalendar",
-      "typeVersion": 1.3,
+      "typeVersion": 1.4,
       "position": [
         1280,
         300

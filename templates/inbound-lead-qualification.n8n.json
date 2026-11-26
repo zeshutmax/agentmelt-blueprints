@@ -454,7 +454,7 @@
       "id": "inbound-lead-qualification-07",
       "name": "HubSpot: Update the CRM",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         2560,
         300

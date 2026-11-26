@@ -262,7 +262,7 @@
       "id": "document-generation-automation-02",
       "name": "HubSpot: Pull the client record",
       "type": "n8n-nodes-base.hubspot",
-      "typeVersion": 2.2,
+      "typeVersion": 2.3,
       "position": [
         640,
         300
