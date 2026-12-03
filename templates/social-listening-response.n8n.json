@@ -542,7 +542,7 @@
       "id": "social-listening-response-06",
       "name": "Approve and post",
       "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
+      "typeVersion": 1.2,
       "position": [
         2880,
         300

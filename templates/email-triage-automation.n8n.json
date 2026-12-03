@@ -600,7 +600,7 @@
       "id": "email-triage-automation-07",
       "name": "Approve and send",
       "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
+      "typeVersion": 1.2,
       "position": [
         3200,
         300

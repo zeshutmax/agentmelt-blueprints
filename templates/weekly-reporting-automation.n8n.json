@@ -281,7 +281,7 @@
       "id": "weekly-reporting-automation-01",
       "name": "Postgres: Run the metric queries",
       "type": "n8n-nodes-base.postgres",
-      "typeVersion": 2.8,
+      "typeVersion": 2.9,
       "position": [
         640,
         300
@@ -457,7 +457,7 @@
       "id": "weekly-reporting-automation-06",
       "name": "Approve",
       "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
+      "typeVersion": 1.2,
       "position": [
         2560,
         300

@@ -489,7 +489,7 @@
       "id": "customer-win-back-automation-05",
       "name": "Approve high-value sends",
       "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
+      "typeVersion": 1.2,
       "position": [
         2560,
         300
